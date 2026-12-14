@@ -1,0 +1,33 @@
+config,label,endpoint,concurrency,requests,errors,wall_s,throughput_rps,mean_ms,p50_ms,p90_ms,p99_ms,max_ms,server_cpu_s,server_cpu_ms_per_req,client_cpu_s,client_cpu_pct
+numpy-http,stdlib http.server + numpy,health,1,136806,0,6.0,22800.892,0.043,0.041,0.047,0.053,4.533,4.74,0.035,1.42,23.7
+numpy-http,stdlib http.server + numpy,health,8,129397,0,6.001,21561.107,0.37,0.331,0.608,1.252,4.237,4.76,0.037,1.41,23.5
+numpy-http,stdlib http.server + numpy,predict,1,32800,0,10.0,3279.982,0.301,0.297,0.315,0.334,4.873,9.11,0.278,0.87,8.7
+numpy-http,stdlib http.server + numpy,predict,2,32264,0,10.001,3226.066,0.617,0.603,0.899,1.046,5.488,9.15,0.284,0.84,8.4
+numpy-http,stdlib http.server + numpy,predict,4,32719,0,10.001,3271.614,1.22,1.196,1.842,2.703,6.678,9.11,0.278,0.86,8.6
+numpy-http,stdlib http.server + numpy,predict,8,32774,0,10.003,3276.565,2.439,2.381,3.953,5.631,9.628,9.14,0.279,0.83,8.3
+numpy-http,stdlib http.server + numpy,predict,16,32610,0,10.005,3259.476,4.905,4.72,8.244,11.31,18.813,9.13,0.28,0.82,8.2
+numpy-http,stdlib http.server + numpy,predict,32,31065,0,10.011,3103.231,10.304,9.852,17.078,24.235,38.186,9.2,0.296,0.78,7.8
+onnx-http,stdlib http.server + ONNX Runtime,health,1,138510,0,6.0,23084.978,0.042,0.041,0.047,0.052,4.562,4.73,0.034,1.42,23.7
+onnx-http,stdlib http.server + ONNX Runtime,health,8,127650,0,6.003,21264.779,0.375,0.336,0.619,1.258,5.36,4.78,0.037,1.37,22.8
+onnx-http,stdlib http.server + ONNX Runtime,predict,1,32674,0,10.0,3267.337,0.302,0.297,0.322,0.345,4.788,9.11,0.279,0.89,8.9
+onnx-http,stdlib http.server + ONNX Runtime,predict,2,32786,0,10.001,3278.161,0.607,0.593,0.882,0.974,6.418,9.13,0.278,0.88,8.8
+onnx-http,stdlib http.server + ONNX Runtime,predict,4,32397,0,10.002,3239.109,1.232,1.209,1.865,2.727,7.484,9.16,0.283,0.85,8.5
+onnx-http,stdlib http.server + ONNX Runtime,predict,8,32468,0,10.001,3246.39,2.461,2.408,4.012,5.696,10.062,9.19,0.283,0.83,8.3
+onnx-http,stdlib http.server + ONNX Runtime,predict,16,32147,0,10.005,3213.231,4.976,4.784,8.316,11.691,17.947,9.18,0.286,0.81,8.1
+onnx-http,stdlib http.server + ONNX Runtime,predict,32,30329,0,10.012,3029.367,10.555,9.976,17.816,25.739,38.298,9.17,0.302,0.78,7.8
+flask-numpy,"Flask + gunicorn (1 worker, 32 threads) + numpy",health,1,20459,0,6.0,3409.765,0.291,0.287,0.371,0.418,4.953,5.6,0.274,0.41,6.8
+flask-numpy,"Flask + gunicorn (1 worker, 32 threads) + numpy",health,8,22049,0,6.003,3673.302,2.176,1.904,3.678,5.676,12.936,5.59,0.254,0.43,7.2
+flask-numpy,"Flask + gunicorn (1 worker, 32 threads) + numpy",predict,1,13253,0,10.001,1325.201,0.75,0.74,0.868,0.925,4.499,9.41,0.71,0.53,5.3
+flask-numpy,"Flask + gunicorn (1 worker, 32 threads) + numpy",predict,2,13751,0,10.001,1374.963,1.451,1.307,2.246,3.517,8.01,9.44,0.686,0.49,4.9
+flask-numpy,"Flask + gunicorn (1 worker, 32 threads) + numpy",predict,4,13776,0,10.003,1377.187,2.9,2.618,5.006,7.367,14.91,9.44,0.685,0.49,4.9
+flask-numpy,"Flask + gunicorn (1 worker, 32 threads) + numpy",predict,8,14403,0,10.005,1439.517,5.553,5.319,9.184,13.286,21.969,9.45,0.656,0.5,5.0
+flask-numpy,"Flask + gunicorn (1 worker, 32 threads) + numpy",predict,16,14153,0,10.012,1413.577,11.31,10.351,20.353,28.853,42.574,9.49,0.671,0.47,4.7
+flask-numpy,"Flask + gunicorn (1 worker, 32 threads) + numpy",predict,32,14135,0,10.024,1410.142,22.662,19.628,49.189,70.604,108.252,9.5,0.672,0.46,4.6
+flask-onnx,"Flask + gunicorn (1 worker, 32 threads) + ONNX Runtime",health,1,20710,0,6.0,3451.553,0.287,0.283,0.365,0.411,4.868,5.62,0.271,0.41,6.8
+flask-onnx,"Flask + gunicorn (1 worker, 32 threads) + ONNX Runtime",health,8,21924,0,6.002,3652.601,2.188,1.909,3.681,5.675,13.703,5.6,0.255,0.42,7.0
+flask-onnx,"Flask + gunicorn (1 worker, 32 threads) + ONNX Runtime",predict,1,13251,0,10.0,1325.057,0.75,0.742,0.871,0.924,4.414,9.43,0.712,0.53,5.3
+flask-onnx,"Flask + gunicorn (1 worker, 32 threads) + ONNX Runtime",predict,2,13760,0,10.001,1375.908,1.45,1.313,2.234,3.533,7.425,9.45,0.687,0.48,4.8
+flask-onnx,"Flask + gunicorn (1 worker, 32 threads) + ONNX Runtime",predict,4,14116,0,10.001,1411.421,2.83,2.533,4.909,7.185,14.256,9.44,0.669,0.5,5.0
+flask-onnx,"Flask + gunicorn (1 worker, 32 threads) + ONNX Runtime",predict,8,14054,0,10.003,1404.917,5.69,5.342,9.57,13.628,21.352,9.45,0.672,0.48,4.8
+flask-onnx,"Flask + gunicorn (1 worker, 32 threads) + ONNX Runtime",predict,16,14166,0,10.012,1414.96,11.299,10.254,20.545,29.565,43.226,9.49,0.67,0.44,4.4
+flask-onnx,"Flask + gunicorn (1 worker, 32 threads) + ONNX Runtime",predict,32,14095,0,10.026,1405.794,22.73,19.764,49.461,71.251,100.453,9.5,0.674,0.45,4.5

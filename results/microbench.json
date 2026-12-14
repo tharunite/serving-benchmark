@@ -1,0 +1,50 @@
+{
+  "json_decode_784_floats": {
+    "median_ms": 0.0507,
+    "p99_ms": 0.0574
+  },
+  "to_float32_array": {
+    "median_ms": 0.0648,
+    "p99_ms": 0.0738
+  },
+  "numpy_forward": {
+    "median_ms": 0.0569,
+    "p99_ms": 0.0785
+  },
+  "onnxruntime_run": {
+    "median_ms": 0.0438,
+    "p99_ms": 0.0681
+  },
+  "full_predict_handler_numpy": {
+    "median_ms": 0.1432,
+    "p99_ms": 0.1792
+  },
+  "full_predict_handler_onnx": {
+    "median_ms": 0.1365,
+    "p99_ms": 0.1782
+  },
+  "response_json_encode": {
+    "median_ms": 0.0016,
+    "p99_ms": 0.002
+  },
+  "batch_scaling": {
+    "batch_1": {
+      "numpy_ms_per_batch": 0.0566,
+      "onnx_ms_per_batch": 0.0439,
+      "numpy_us_per_sample": 56.6,
+      "onnx_us_per_sample": 43.9
+    },
+    "batch_8": {
+      "numpy_ms_per_batch": 0.2751,
+      "onnx_ms_per_batch": 0.0808,
+      "numpy_us_per_sample": 34.39,
+      "onnx_us_per_sample": 10.1
+    },
+    "batch_32": {
+      "numpy_ms_per_batch": 0.4283,
+      "onnx_ms_per_batch": 0.1893,
+      "numpy_us_per_sample": 13.38,
+      "onnx_us_per_sample": 5.92
+    }
+  }
+}

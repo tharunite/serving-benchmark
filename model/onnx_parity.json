@@ -1,0 +1,6 @@
+{
+  "samples": 2000,
+  "max_abs_diff": 7.450580596923828e-07,
+  "mean_abs_diff": 5.749215770123328e-09,
+  "argmax_agreement": 1.0
+}

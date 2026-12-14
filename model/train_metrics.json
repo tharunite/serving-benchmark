@@ -1,0 +1,40 @@
+{
+  "architecture": [
+    784,
+    512,
+    256,
+    10
+  ],
+  "n_params": 535818,
+  "epochs": 4,
+  "batch_size": 128,
+  "optimizer": "Adam(lr=0.001)",
+  "train_seconds": 11.43,
+  "final_test_acc": 0.9813,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.22112202066580455,
+      "train_acc_10k": 0.9735,
+      "test_acc": 0.9691
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.08148561959266662,
+      "train_acc_10k": 0.9854,
+      "test_acc": 0.9756
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.04933711988329888,
+      "train_acc_10k": 0.9902,
+      "test_acc": 0.979
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.03543060512592395,
+      "train_acc_10k": 0.994,
+      "test_acc": 0.9813
+    }
+  ]
+}

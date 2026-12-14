@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-12-14T16:51:08+0530",
+  "host": "modal",
+  "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+  "vcpus_visible": 1,
+  "mem_total_mb": 1993,
+  "kernel": "Linux-7.3.4-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "onnxruntime": "1.23.2",
+  "onnx": "1.23.2",
+  "loadavg_at_start": [
+    6.60888671875,
+    5.65625,
+    3.04052734375
+  ]
+}
